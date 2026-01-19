@@ -1,0 +1,45 @@
+
+
+#btn1{
+    background-color:red;
+    border-radius: 5px;
+    padding: 20px,10px;
+}
+#btn1:hover{
+    background-color:white;
+
+    
+}
+
+
+#heading{
+    color: rgb(11, 10, 10);
+    text-transform: capitalize;
+     margin-top: 30px;
+    
+}
+
+#para{
+    color:green;
+    margin: 15px 0 30px 0;
+    
+}
+
+#body{
+    text-align: center;
+    text-transform: capitalize;
+    font-family:'Times New Roman', Times, serif;
+   
+
+
+}
+a{
+ text-decoration: none; /*remove underline*/
+}
+a:hover{
+   color: red;
+}
+
+#logo{
+    margin-bottom: 200px;
+}
